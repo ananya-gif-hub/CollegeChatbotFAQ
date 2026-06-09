@@ -1,0 +1,17 @@
+
+{
+    " faqs ": [
+        {
+          "question": "what are college timmings?",
+          "answers":"college starts at 9am and ends at 4pm"
+        },
+        {
+          "question":"where is the library?",
+          "answers":"it is at the university building"
+        },
+        {
+            "question":"who is the HOD od cse department?",
+            "answers": "Dr.abc is the hod of cse"
+        }
+    ]
+}
