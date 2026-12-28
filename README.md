@@ -4,7 +4,7 @@ A lightweight Python and Streamlit chatbot that answers frequently asked college
 
 ## Live demo
 
-Deployment pending; the live link will be added after testing.
+[Try the live College FAQ Chatbot](https://ananya-college-chatbot.streamlit.app/)
 
 ## Features
 
@@ -23,6 +23,17 @@ streamlit run app1.py
 ```
 
 Run the unit tests with `python -m unittest test_chatbot`.
+
+## Deployment tools
+
+| Tool | Role |
+| --- | --- |
+| GitHub | Source code hosting and version control |
+| Streamlit Community Cloud | Public app hosting and deployment from GitHub |
+| Streamlit | Python web application framework |
+| pip / requirements.txt | Dependency installation |
+
+The deployed app uses a local JSON FAQ dataset; it does not require a database or API key.
 
 ## Deploy
 
