@@ -1,17 +1,33 @@
-
 {
-    " faqs ": [
-        {
-          "question": "what are college timmings?",
-          "answers":"college starts at 9am and ends at 4pm"
-        },
-        {
-          "question":"where is the library?",
-          "answers":"it is at the university building"
-        },
-        {
-            "question":"who is the HOD od cse department?",
-            "answers": "Dr.abc is the hod of cse"
-        }
-    ]
+  "faqs": [
+    {
+      "question": "What are the college timings?",
+      "answers": "College starts at 9am and ends at 4pm.",
+      "aliases": [
+        "what are college timmings?",
+        "what are college timings?",
+        "college timings",
+        "what time does college start",
+        "when does college end"
+      ]
+    },
+    {
+      "question": "Where is the library?",
+      "answers": "It is at the university building.",
+      "aliases": [
+        "library location",
+        "where can i find the library"
+      ]
+    },
+    {
+      "question": "Who is the HOD of the CSE department?",
+      "answers": "Dr. ABC is the HOD of CSE (sample name).",
+      "aliases": [
+        "who is the HOD od cse department?",
+        "who is the HOD of cse department?",
+        "who is the cse hod",
+        "cse hod"
+      ]
+    }
+  ]
 }
